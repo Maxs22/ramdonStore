@@ -25,3 +25,4 @@ dist-ssr
 *.sw?
 # Local Pi runtime state
 .atl/
+.pi-subagents/
